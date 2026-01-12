@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: TelephoneBillCalculator
+
+springdoc:
+  openapi:
+    version: '1.0'
+  api-docs:
+    path: '/v3/docs'
+  swagger-ui:
+    path: '/swagger'
+    disable-swagger-default-url: true
+    display-request-duration: true
+    operations-sorter: alpha
+
+logging:
+  config: classpath:log4j2.yml
+  level:
+    org:
+      springframework:
+        web:
+          filter:
+            CommonsRequestLoggingFilter: INFO
